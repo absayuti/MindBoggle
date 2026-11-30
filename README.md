@@ -6,6 +6,9 @@ The versions reposited here are recreations based on the said "Mind Boggle".
 
 ## Commodore BASIC 2.0
 
+* Commodore/MindBoggle64.bas - Sourcecode edited in CBM PRG Studio
+* Commodore/MindBoggle64.D64 - Disk image of the program
+
 ## FreeBASIC
 
 ## PicoCalc mmBASIC

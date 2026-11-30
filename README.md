@@ -11,7 +11,13 @@ The versions reposited here are recreations based on the said "Mind Boggle".
 
 ## FreeBASIC
 
+* FreeBASIC/mindboggle.bas - source code in FreeBAASIC
+
 ## PicoCalc mmBASIC
 
+* PicoCalc/mindboggle.bas - source code in mmBASIC (MMbasic)
+
 ## Python TkInter
+
+* Python/mindboggle.py - source code written in Python with TkInter
 
